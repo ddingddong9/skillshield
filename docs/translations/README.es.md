@@ -18,7 +18,7 @@ En una auditoría de ClawHub, el mercado de skills de OpenClaw, 341 de 2.857 ski
 [![Help wanted](https://img.shields.io/github/issues/skillshield-hq/skillshield/help%20wanted?style=flat-square&label=help%20wanted)](https://github.com/skillshield-hq/skillshield/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22)
 [![LinkedIn](https://img.shields.io/badge/-Linda_Oraegbunam-blue?logo=linkedin&style=flat-square)](https://www.linkedin.com/in/linda-oraegbunam/)
 
-Léelo en: [English](../../README.md) · Español
+Léelo en: [English](../../README.md) · Español · [한국어](README.ko.md)
 
 ## Participa
 

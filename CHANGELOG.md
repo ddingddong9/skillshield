@@ -4,6 +4,10 @@ All notable changes to this project are listed here. The format follows [Keep a 
 
 ## [Unreleased]
 
+### Added
+
+- The README is now available in Korean at `docs/translations/README.ko.md`, linked from the "Read this in" line in the README and the Spanish translation (#312, by @ddingddong9).
+
 ## [1.5.0] - 2026-12-13
 
 ### Upgrade notes
